@@ -25,21 +25,8 @@
    384,
    480
   ],
-  "base": "/images/_opt/og-photo.bf47a01eee",
-  "stamp": "bf47a01eee"
- },
- "/images/post-1.jpg": {
-  "w": 640,
-  "h": 1136,
-  "widths": [
-   96,
-   128,
-   256,
-   384,
-   640
-  ],
-  "base": "/images/_opt/post-1.09a7047dce",
-  "stamp": "09a7047dce"
+  "base": "/images/_opt/og-photo.f0e07dc730",
+  "stamp": "f0e07dc730"
  },
  "/images/post-10.jpg": {
   "w": 1320,

@@ -11,9 +11,10 @@ export const site: SiteConfig = {
   theme: {
     preset: "floral-elegant",
     colors: { accent: "#b08d45" },
+    wordmark: "display",
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Event decor and styling in the GTA",
@@ -21,7 +22,7 @@ export const site: SiteConfig = {
     subhead: "SD Events creates event decor and styling across the Greater Toronto Area: themed dholki setups, mehndi stages, wedding and nikkah backdrops, and custom Urdu welcome signs. Now booking decor for 2027. DM or email to book.",
     primaryCta: { label: "DM to book", href: "https://ig.me/m/sdevents.gta" },
     images: [
-      { src: "/images/post-1.jpg", alt: "A pink and sage draped dholki setup with floor cushions by SD Events", width: 640, height: 1136 },
+      { src: "/images/post-10.jpg", alt: "A colourful 90s themed dholki stage with bright drapes, tinsel and floor seating by SD Events", width: 1320, height: 1760 },
       { src: "/images/post-2.jpg", alt: "A pink and green draped backdrop with florals and white seating by SD Events", width: 720, height: 1280 },
       { src: "/images/post-9.jpg", alt: "A draped mehndi stage with colourful hanging garlands and floor cushions by SD Events", width: 720, height: 1280 },
     ],
@@ -67,11 +68,11 @@ export const site: SiteConfig = {
   gallery: {
     title: "Recent setups",
     items: [
-      { src: "/images/post-1.jpg", width: 640, height: 1136, alt: "A pink and sage draped dholki setup with floor cushions by SD Events", caption: "A pink and sage dholki setup", href: "https://www.instagram.com/p/Dggq3s8hRth/" },
+      { src: "/images/post-3.jpg", width: 1320, height: 2347, alt: "A backdrop of hanging yellow and pink flower garlands above white seating by SD Events", caption: "A floral garland backdrop", href: "https://www.instagram.com/p/DfpU9dYBVdM/" },
       { src: "/images/post-2.jpg", width: 720, height: 1280, alt: "A pink and green draped backdrop with florals and white seating by SD Events", caption: "A Strawberry Matcha themed dholki", href: "https://www.instagram.com/p/DfvsUlQBBys/" },
       { src: "/images/post-9.jpg", width: 720, height: 1280, alt: "A draped mehndi stage with colourful hanging garlands and floor cushions by SD Events", caption: "A mehndi stage", href: "https://www.instagram.com/p/DaDzgWxvUqA/" },
       { src: "/images/post-10.jpg", width: 1320, height: 1760, alt: "A colourful 90s themed dholki stage with bright drapes and floor seating by SD Events", caption: "A 90s themed dholki", href: "https://www.instagram.com/p/DaCFrFLlXiq/" },
-      { src: "/images/post-3.jpg", width: 1320, height: 2347, alt: "A floral backdrop framed by hanging pink flowers by SD Events", caption: "A floral backdrop", href: "https://www.instagram.com/p/DfpU9dYBVdM/" },
+      { src: "/images/post-8.jpg", width: 720, height: 1280, alt: "A mehndi stage with colourful hanging garlands, carved chairs and floral stools by SD Events", caption: "A mehndi stage with floral stools", href: "https://www.instagram.com/p/DaS4z0ruTrj/" },
       { src: "/images/post-11.jpg", width: 1320, height: 1760, alt: "A colourful dholki setup with hanging garlands and floor cushions by SD Events", caption: "A colourful dholki setup", href: "https://www.instagram.com/p/DaCFrFLlXiq/" },
     ],
   },
@@ -80,7 +81,7 @@ export const site: SiteConfig = {
 
   instagram: {
     handle: "sdevents.gta",
-    embeds: ["https://www.instagram.com/p/Dggq3s8hRth/", "https://www.instagram.com/p/DfvsUlQBBys/", "https://www.instagram.com/p/DaDzgWxvUqA/"],
+    embeds: ["https://www.instagram.com/p/DaCFrFLlXiq/", "https://www.instagram.com/p/DfvsUlQBBys/", "https://www.instagram.com/p/DaDzgWxvUqA/"],
   },
 
   order: {
